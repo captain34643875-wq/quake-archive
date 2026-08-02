@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/pages/aboutpage.tsx","./src/pages/earthquakedetailpage.tsx","./src/pages/earthquakelistpage.tsx","./src/pages/homepage.tsx","./src/pages/notfoundpage.tsx","./src/pages/statisticspage.tsx","./src/services/mockapi.ts","./src/types/earthquake.ts","./src/utils/earthquakeutils.ts"],"version":"5.9.3"}
